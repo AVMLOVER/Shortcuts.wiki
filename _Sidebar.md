@@ -18,3 +18,4 @@
 - [小组件与磁贴](Widgets-and-Tiles)
 - [构建与 CI](Build-and-CI)
 - [常见问题](FAQ)
+- [设备操作与 Root](Device-and-Root)
